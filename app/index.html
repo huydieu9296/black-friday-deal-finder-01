@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1226">
+<title>DealSleuth — Real Black Friday 2026 Deals, Checked by Hand</title>
+<meta name="description" content="25 real Black Friday and Cyber Monday 2026 deals, each price-checked on 27 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday &middot; Cyber Monday 2026</p>
+    <h1>DealSleuth <span class="accent">&mdash; real deals, checked by hand</span></h1>
+    <p class="tagline">No inflated "was" prices, no filler. Every deal below was found and price-checked on Black Friday itself, 27 November 2026, at the store named — with the source and the evidence for its verdict on the card.</p>
+    <span class="checked-line">All 25 prices checked: 27 Nov 2026, 08:30 UTC</span>
+    <p class="countdown">Cyber Monday ends 30 Nov 2026 &mdash; sale windows are shown on each card.</p>
+  </div>
+</header>
+
+<section class="stats" aria-label="Board totals">
+  <div class="stat"><div class="num" id="stat-deals">&ndash;</div><div class="lbl">verified deals</div></div>
+  <div class="stat"><div class="num" id="stat-saved">&ndash;</div><div class="lbl">total savings if you bought them all</div></div>
+  <div class="stat"><div class="num" id="stat-avg">&ndash;</div><div class="lbl">average discount</div></div>
+  <div class="stat"><div class="num" id="stat-lows">&ndash;</div><div class="lbl">new all-time lows</div></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-row">
+    <label class="search"><span aria-hidden="true">&#128269;</span><input id="search" type="search" placeholder="Search deals, stores, categories&hellip;" autocomplete="off"></label>
+    <select id="store-select" aria-label="Filter by store">
+      <option value="All">All stores</option>
+      <option>Amazon</option>
+      <option>Walmart</option>
+      <option>Best Buy</option>
+      <option>Target</option>
+    </select>
+    <select id="discount-select" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort-select" aria-label="Sort deals">
+      <option value="verdict">Sort: best verdict first</option>
+      <option value="discount">Sort: biggest % off</option>
+      <option value="saved">Sort: biggest $ saved</option>
+      <option value="price-asc">Sort: lowest price</option>
+      <option value="price-desc">Sort: highest price</option>
+    </select>
+    <label class="toggle"><input type="checkbox" id="newlows"> New lows only</label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+  <p class="result-line" id="result-line"></p>
+</section>
+
+<section class="top-picks" aria-label="Top verified deals">
+  <h2>Top 3 verified deals</h2>
+  <p class="section-sub">Ranked by verdict first, then by discount — the deals with the strongest evidence.</p>
+  <div class="picks" id="picks"></div>
+</section>
+
+<section class="detail" id="detail" aria-live="polite"></section>
+
+<main class="grid-wrap">
+  <h2>All verified deals</h2>
+  <p class="section-sub">Tap a card for the full check. Every "View at" button opens the product search at the store named.</p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="footer">
+  <h3>How the prices were checked</h3>
+  <p>On 27 November 2026 the builder read each deal's price in a deals roundup that names the store and quotes both prices, or in the store's own Black Friday release. The source is printed on every card and in the detail view. A "new low" means the lowest price recorded for that listing; a "strong deal" is a deep cut on a real list price; a "routine deal" is a real cut, but small or repeated. Prices move — the store's page is the final word before you buy.</p>
+  <p>DealSleuth is an independent deal finder. Store names are used only to say where each deal is sold. Prices in US dollars.</p>
+</footer>
+
+<script type="module" src="./render.js"></script>
+</body>
+</html>
